@@ -5,7 +5,7 @@
 | id              | integer  | not null, primary key     |
 | username      | string   |   not null, indexed       |
 | email           | string   | not null, indexed|
-| img_url         | string   | optinal                 |
+| img_url         | string   | optional                 |
 | password_digest | string   | not null                  |
 | session token   | string   | not null, indexed, unique |
 | created_at      | datetime | not null                  |
