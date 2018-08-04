@@ -1,0 +1,34 @@
+## Our components are organized as follows:
+* `Root`
+  * `App`
+    * `NavBar`
+    * `Main-container`
+    * `Footer`
+#### `Main-container` components:
+* `/`
+  * `Splash`
+* `/spots?`
+  * `SearchForm`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/feed`
+  * `SpotIndex`
+    * `SpotIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `BookingIndex`
+    * `BookingIndexItem`
+* `/spots/:spotId/bookings/new`
+  * `BookingForm`
+* `/booking/:bookingId/edit`
+  * `BookingForm`
+* `/spots/new`
+  * `SpotForm`
+* `/spots/:spotId/edit`
+  * `SpotForm`
+* `/spots/:spotId`
+  * `SpotShow`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
