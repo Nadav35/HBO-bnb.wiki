@@ -1,5 +1,4 @@
-#### (tbd), an AirBnB clone, is an online application that allows users
-to search for short-term lodging, post reviews, and create new listings.
+#### (tbd), an AirBnB clone, is an online application that allows users to search for short-term lodging, post reviews, and create new listings.
 
 ## 1. New account creation, login, and guest/demo login (08/09/2018)
   * Users can sign up, sign in, and log out
