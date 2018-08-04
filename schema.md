@@ -3,9 +3,8 @@
 | column name        | date type           | details  |
 | ------------- |:-------------:| -----:|
 | id              | integer  | not null, primary key     |
-| first name      | string   |   not null, indexed       |
-| last name       | string   | not null, indexed         |
-| email           | string   | not null, indexed, unique |
+| username      | string   |   not null, indexed       |
+| email           | string   | not null, indexed|
 | img_url         | string   | optinal                 |
 | password_digest | string   | not null                  |
 | session token   | string   | not null, indexed, unique |
