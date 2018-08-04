@@ -35,7 +35,6 @@
 | owner_id           | integer   | not null, indexed |
 | spot img_url         | string   | optional                  |
 | location      | text | not null                  |
-| availability | date | not null, indexed |
 | price      | integer | not null |
 | created_at | datetime | not null |
 | updates at | datetime | not null |
