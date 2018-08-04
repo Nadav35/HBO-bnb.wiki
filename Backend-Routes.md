@@ -21,3 +21,6 @@
   * `POST /api/spots/:spot_id/reviews` - post a new review
   * `DELETE /api/reviews/:id` - delete a review
   * `PATCH /api/reviews/:id` - edit a review
+## `session`
+  * `POST /api/session` - log in
+  * `DELETE /api/session` - log out
