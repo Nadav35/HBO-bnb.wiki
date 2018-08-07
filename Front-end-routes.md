@@ -2,9 +2,9 @@
 * `Root`
   * `App`
     * `NavBar`
-    * `Main-container`
+    * `MainContainer`
     * `Footer`
-#### `Main-container` components:
+#### `MainContainer` components:
 * `/`
   * `Splash`
 * `/spots?`
