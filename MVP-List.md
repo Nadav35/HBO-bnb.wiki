@@ -8,6 +8,7 @@
 ## 3. Spots (08/11/2018)
   * Spots on the splash page can be viewed by anyone
   * Logged in users can create a new spot
+  * Users can delete spots they created
   * Logged in users can edit a spot they created
 ## 4. Bookings (08/13/2018)
   * Logged in users can create a new booking
