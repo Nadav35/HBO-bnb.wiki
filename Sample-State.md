@@ -5,30 +5,30 @@
         1: {
           id: 1,
           username: "gazap",
-          img_url: "images/users/gazap.png"
+          imgUrl: "images/users/gazap.png"
         },
         2: {
           id: 2,
           username: "mary",
-          img_url: "images/users/mary.png"
+          imgUrl: "images/users/mary.png"
         }
       },
       bookings: {
         1: {
           id: 1,
-          start_date: 12-14-2018,
-          end_date: 12-17-2018,
-          guests: 4,
-          spot_id: 2,
-          booker_id: 1
+          startDate: 12-14-2018,
+          endDate: 12-17-2018,
+          numGuests: 4,
+          spoId: 2,
+          bookeId: 1
         },
         2: {
           id: 2,
-          start_date: 09-15-2018,
-          end_date: 09-18-2018,
-          guests: 2,
-          spot_id: 1,
-          booker_id: 2
+          startDate: 09-15-2018,
+          endDate: 09-18-2018,
+          numGuests: 2,
+          spoId: 1,
+          bookeId: 2
         }
       },
 
@@ -37,17 +37,17 @@
           id: 1,
           title: "Auntie Sophia amazing B&B",
           description: "Come for the cheap price, stay for the awesome tea",
-          owner_id: 5,
-          spot_img_url: "images/spots/sophia.png",
+          owneId: 5,
+          imgUrl: "images/spots/sophia.png",
           location: "Boise, Idaho",
-          price: 99
+          price: 99.5
         },
         2: {
           id: 2,
           title: "Al Swearengen's Saloon",
           description: "Serving the cheapest whiskey since 1855",
-          owner_id: 7,
-          spot_img_url: "images/spots/al.png",
+          ownerId: 7,
+          imgUrl: "images/spots/al.png",
           location: "Deadwood, South Dakota",
           price: 20
         }
@@ -58,15 +58,15 @@
           id: 1,
           rating: 3,
           description: "I hate tea",
-          reviewer_id: 9,
-          spot_id: 1
+          reviewerId: 9,
+          spotId: 1
         },
         2: {
           id: 2,
           rating: 5,
           description: "Damn, this is some fine whiskey",
-          reviewer_id: 19,
-          spot_id: 2
+          reviewerId: 19,
+          spotId: 2
         }
       }
     },
