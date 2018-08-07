@@ -12,7 +12,7 @@
   * `GET /api/spots` - fetch all spots (filtered by
     `data / params`)
   * `GET /api/spots/:id` - returns a spot
-  * `POST /api/users/:user_id/spots` - creates a new spot
+  * `POST /api/spots` - creates a new spot (using `currentUser` from our state)
   * `DELETE /api/spots/:id` - delete a spot
   * `PATCH /api/spots/:id` - edit a spot
 ## `reviews`
