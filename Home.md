@@ -1,7 +1,7 @@
 Welcome to the Airbnb-clone wiki!
 
 # Design Documents
-[AirBnB-clone live](https://hbo-bnb.herokuapp.com/#/login)
+[AirBnB-clone live](https://hbo-bnb.herokuapp.com/#/)
 
   * [Backend Routes](https://github.com/Nadav35/Airbnb-clone/wiki/Backend-Routes)
 
