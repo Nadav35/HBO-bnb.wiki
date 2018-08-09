@@ -42,7 +42,7 @@
 | `img_url`    | string   | not null, indexed         |
 | `lng`        | float    | not null, indexed         |
 | `lat`        | float    | not null, indexed         |
-| `location`   | text     | not null, indexed         |
+| `location`   | string   | not null, indexed         |
 | `price`      | float    | not null, indexed         |
 | `created_at` | datetime | not null                  |
 | `updated_at` | datetime | not null                  |
